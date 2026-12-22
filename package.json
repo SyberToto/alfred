@@ -1,0 +1,11 @@
+{
+  "name": "alfred",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal learning system on pi: archive raw sessions, distill them into long-term memory, recall later.",
+  "keywords": ["pi-package"],
+  "type": "module",
+  "pi": {
+    "extensions": ["./extensions/alfred/index.ts"]
+  }
+}

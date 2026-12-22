@@ -1,0 +1,4 @@
+node_modules/
+.DS_Store
+# If you point memoryDir/sessionsDir into this repo: commit memory/, never raw sessions.
+sessions/
